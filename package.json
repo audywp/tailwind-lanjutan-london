@@ -1,0 +1,16 @@
+{
+  "name": "tailwind-lanjutan",
+  "version": "1.0.0",
+  "description": "tailwind css",
+  "license": "ISC",
+  "author": "audy",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "mulai": "npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch"
+  },
+  "dependencies": {
+    "@tailwindcss/cli": "^4.2.1",
+    "tailwindcss": "^4.2.1"
+  }
+}
